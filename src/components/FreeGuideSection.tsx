@@ -1,6 +1,6 @@
 import { Check } from 'lucide-react';
 import bookImage from 'figma:asset/cae61b1a3411b150f3b4a5222117132e72a33cd5.png';
-import freeGuideBg from '../assets/backround images/new bg (3).png';
+import freeGuideBg from '../assets/backround images/new bg3.png';
 
 export default function FreeGuideSection() {
   return (
@@ -10,7 +10,8 @@ export default function FreeGuideSection() {
         backgroundImage: `url(${freeGuideBg})`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
-        backgroundRepeat: 'no-repeat'
+        backgroundRepeat: 'no-repeat',
+        backgroundColor: '#FFE5EA' // Fallback pink background color
       }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-12 relative z-10">
