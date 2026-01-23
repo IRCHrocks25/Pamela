@@ -831,7 +831,10 @@ export default function App() {
         transition={{ duration: 0.6 }}
         className="py-16 md:py-24 px-4 md:px-8 relative overflow-hidden"
         style={{ 
-          backgroundColor: '#FFF5F0'
+          backgroundImage: `url(${aboutPamelaBg})`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          backgroundRepeat: 'no-repeat'
         }}
       >
         <div className="relative z-10 max-w-7xl mx-auto w-full">
@@ -851,7 +854,7 @@ export default function App() {
 
           {/* Main Heading with Brushstrokes */}
           <div className="text-center mb-8 md:mb-12 max-w-4xl mx-auto">
-            <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl 2xl:text-6xl mb-6 md:mb-8" style={{ fontFamily: "'DM Serif Display', serif", color: '#D24D68' }}>
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl mb-6 md:mb-8" style={{ fontFamily: "'DM Serif Display', serif", color: '#D24D68' }}>
               <span className="block sm:inline">The{' '}Brush{' '}Left{' '}</span>
               <span className="relative inline-block px-2">
                 <img 

@@ -3037,6 +3037,18 @@ html {
   }
 }
 
+/* Free Guide Section - Heading One Line */
+.heading-one-line {
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .heading-one-line {
+    white-space: normal;
+    font-size: clamp(24px, 7vw, 32px) !important;
+  }
+}
+
 /* Free Guide Section - Book Mobile Styles */
 .book-container-mobile {
   transform: perspective(800px) rotateY(-8deg) rotateX(3deg);

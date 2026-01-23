@@ -5,13 +5,12 @@ import freeGuideBg from '../assets/backround images/new bg (3).png';
 export default function FreeGuideSection() {
   return (
     <section 
-      className="relative py-8 sm:py-12 md:py-20 lg:py-28 overflow-hidden w-full" 
+      className="relative py-8 sm:py-12 md:py-20 lg:py-28 overflow-hidden w-full min-h-[500px] sm:min-h-[600px] md:min-h-[700px]" 
       style={{
         backgroundImage: `url(${freeGuideBg})`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
-        backgroundRepeat: 'no-repeat',
-        minHeight: 'auto'
+        backgroundRepeat: 'no-repeat'
       }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-12 relative z-10">
@@ -51,7 +50,7 @@ export default function FreeGuideSection() {
             
             {/* Headline */}
             <h2 
-              className="italic"
+              className="italic heading-one-line"
               style={{
                 fontFamily: "'Playfair Display', serif",
                 fontWeight: 600,
