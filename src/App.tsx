@@ -135,7 +135,19 @@ export default function App() {
           </div>
 
             {/* Work With Me Button */}
-            <button className="hidden md:block bg-rose-800 text-white px-3 sm:px-4 md:px-6 py-1.5 sm:py-2 md:py-2.5 rounded-full hover:bg-rose-900 transition-colors text-xs sm:text-sm md:text-base whitespace-nowrap">
+            <button 
+              className="hidden md:block text-white px-4 sm:px-5 md:px-8 py-2 sm:py-2.5 md:py-3 rounded-full transition-colors text-xs sm:text-sm md:text-base whitespace-nowrap ml-3 sm:ml-4 md:ml-6"
+              style={{ 
+                backgroundColor: '#D24D68',
+                border: 'none'
+              }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.backgroundColor = '#C23D58';
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.backgroundColor = '#D24D68';
+              }}
+            >
               Work With Me
             </button>
 
@@ -169,7 +181,19 @@ export default function App() {
                   <User size={20} className="sm:w-6 sm:h-6" />
                 </button>
               </div>
-              <button className="w-full bg-rose-800 text-white px-4 sm:px-6 py-2 sm:py-2.5 rounded-full hover:bg-rose-900 transition-colors mt-3 sm:mt-4 text-sm sm:text-base">
+              <button 
+                className="w-full text-white px-6 sm:px-8 py-2.5 sm:py-3 rounded-full transition-colors mt-4 sm:mt-6 text-sm sm:text-base"
+                style={{ 
+                  backgroundColor: '#D24D68',
+                  border: 'none'
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.backgroundColor = '#C23D58';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.backgroundColor = '#D24D68';
+                }}
+              >
                 Work With Me
               </button>
             </div>
@@ -246,8 +270,18 @@ export default function App() {
               transition={{ duration: 0.5, delay: 0.8 }}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.98 }}
-              className="bg-rose-800 text-white px-4 sm:px-6 md:px-8 py-3 md:py-4 rounded-full hover:bg-rose-900 transition-colors text-xs sm:text-sm md:text-base mx-auto block" 
-              style={{ fontWeight: 400 }}
+              className="text-white px-4 sm:px-6 md:px-8 py-3 md:py-4 rounded-full transition-colors text-xs sm:text-sm md:text-base mx-auto block" 
+              style={{ 
+                fontWeight: 400,
+                backgroundColor: '#D24D68',
+                border: 'none'
+              }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.backgroundColor = '#C23D58';
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.backgroundColor = '#D24D68';
+              }}
             >
               Begin You're Creative Journey
             </motion.button>
@@ -276,7 +310,21 @@ export default function App() {
             className="text-center mb-8 md:mb-12 max-w-4xl mx-auto"
           >
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl mb-4 md:mb-6" style={{ color: '#D24D68', fontFamily: "'DM Serif Display', serif" }}>
-              The <span className="italic">Wisdom</span> Behind the <span className="italic">Method</span>
+              The <span className="italic">Wisdom</span> Behind the <span className="italic relative inline-block px-2 sm:px-3" style={{ zIndex: 1 }}>
+                Method
+                <img 
+                  src={brushImage} 
+                  alt="brushstroke" 
+                  className="absolute top-1/2 left-0 h-auto pointer-events-none"
+                  style={{ 
+                    transform: 'translateY(-50%)',
+                    width: 'calc(100% + 1.5rem)',
+                    opacity: 0.6,
+                    zIndex: -1,
+                    maxHeight: '80%'
+                  }}
+                />
+              </span>
             </h2>
             <p className="text-sm sm:text-base md:text-lg text-gray-800 mb-3 md:mb-4">
               Pamela Lodigiani brings together a unique blend of <strong>structure and soul.</strong><br />
