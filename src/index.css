@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Platypi:wght@300;400;500;600;700&display=swap");
 /*! tailwindcss v4.1.3 | MIT License | https://tailwindcss.com */
 @layer properties {
   @supports (((-webkit-hyphens: none)) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color: rgb(from red r g b)))) {
@@ -2961,4 +2961,101 @@ html {
 @property --tw-duration {
   syntax: "*";
   inherits: false
+}
+
+/* Hero section mobile background positioning */
+.hero-bg-mobile {
+  background-position: right center;
+}
+
+@media (min-width: 768px) {
+  .hero-bg-mobile {
+    background-position: right 20%;
+  }
+}
+
+/* Hide background image on mobile, show pink background */
+@media (max-width: 767px) {
+  .hero-bg-mobile {
+    background-image: none !important;
+  }
+}
+
+/* Navbar links styling - Force black color and pink hover */
+.nav-link {
+  color: #000000 !important;
+  font-size: 1.125rem !important;
+  font-weight: 500 !important;
+  transition: color 0.3s ease !important;
+  text-decoration: none !important;
+  padding: 0.5rem 1rem !important;
+  display: inline-block !important;
+}
+
+.nav-link:hover {
+  color: #D24D68 !important;
+}
+
+/* Navbar icons styling - Force black color and pink hover */
+.nav-icon {
+  color: #000000 !important;
+  transition: color 0.3s ease !important;
+  background: transparent !important;
+  border: none !important;
+  cursor: pointer !important;
+  padding: 0.5rem !important;
+  margin: 0 0.25rem !important;
+}
+
+.nav-icon svg {
+  color: #000000 !important;
+  transition: color 0.3s ease !important;
+}
+
+.nav-icon:hover svg,
+.nav-icon:hover {
+  color: #D24D68 !important;
+}
+
+/* Navbar Logo Container - Mobile Friendly */
+.logo-container {
+  margin-left: 0;
+  transform: none;
+}
+
+@media (min-width: 768px) {
+  .logo-container {
+    margin-left: -1.5rem;
+    transform: translateX(-1rem);
+  }
+}
+
+@media (min-width: 1024px) {
+  .logo-container {
+    margin-left: -2rem;
+    transform: translateX(-1.5rem);
+  }
+}
+
+/* Free Guide Section - Book Mobile Styles */
+.book-container-mobile {
+  transform: perspective(800px) rotateY(-8deg) rotateX(3deg);
+  transform-style: preserve-3d;
+}
+
+.book-image-mobile {
+  transform: perspective(900px) rotateY(-10deg) rotateX(3deg);
+  filter: drop-shadow(15px 20px 30px rgba(0, 0, 0, 0.3));
+}
+
+@media (min-width: 1024px) {
+  .book-container-desktop {
+    transform: perspective(1000px) rotateY(-12deg) rotateX(5deg);
+    transform-style: preserve-3d;
+  }
+  
+  .book-image-desktop {
+    transform: perspective(1200px) rotateY(-15deg) rotateX(5deg);
+    filter: drop-shadow(30px 40px 60px rgba(0, 0, 0, 0.5));
+  }
 }

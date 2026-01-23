@@ -6,7 +6,7 @@ export function ArtBubblesLogo() {
       <img 
         src={logoImage} 
         alt="Art Bubbles Logo" 
-        className="h-12 sm:h-14 md:h-16 w-auto object-contain"
+        className="h-10 sm:h-14 md:h-20 lg:h-24 xl:h-28 w-auto object-contain"
       />
     </div>
   );
